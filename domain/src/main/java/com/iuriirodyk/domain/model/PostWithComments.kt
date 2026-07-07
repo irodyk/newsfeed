@@ -1,0 +1,6 @@
+package com.iuriirodyk.domain.model
+
+data class PostWithComments (
+    val post: Post,
+    val comments: List<Comment>
+)
